@@ -88,6 +88,25 @@ strength meter.
   new browser coverage for the signup guidance and the sort toolbar on desktop
   and mobile.
 
+## Deployment record — 2026-11-30
+
+- Commit `172e0e7` is on `main`; local `HEAD` and `origin/main` both resolve to
+  it. GitHub checks for that commit passed: `frontend`, `database` and
+  `Supabase Preview`.
+- Vercel production deployment `dpl_7RBmja9Wi94v71joH4tYbFw6THu7` is `READY`
+  for project `impact-hub/jetu`, target `production`, aliased to
+  `https://jetu-iota.vercel.app` (created 2026-11-25 22:01 +05:00).
+- Production smoke on 2026-11-30: `/en/signup` renders the new guidance, the
+  `gmial.com` typo suggestion applies, the strength meter reaches `Strong`,
+  and `/en/search` preserves `sort=deadline` and `sort=recent` when a quick
+  deadline chip is used. `/api/health`, `/en/signup` and `/en/search` return 200.
+- PR #13 (`codex/phase-23-deadlines`) is merged with merge commit `a6e0ac6`.
+  This UX follow-up was pushed directly to `main`, so no additional feature PR
+  is pending. Earlier open PRs (#2-#12 and #14) target older diverged branches
+  and were deliberately left untouched rather than merged unreviewed.
+- No remote Supabase migration, reset, seed or configuration change was run for
+  this pass.
+
 ## Honest limitations
 
 - No hosted Supabase project was linked, migrated, reset, or deployed.
